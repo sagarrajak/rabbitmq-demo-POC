@@ -1,0 +1,16 @@
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+
+rabbitmq:
+  queue:
+    name: simplequeue
+  exchange:
+    name: simpleexchange
+  routingkey:
+    name: routingkey.application.name=reabbitmq.demo
