@@ -1,5 +1,6 @@
 package com.debaterr.app.reabbitmq.demo.dto
 
+
 data class CourseDto(
     val id: Int,
     val courseName: String,
@@ -23,3 +24,21 @@ data class StudentDto(
         LANDLINE
     }
 }
+
+data class CreateTodoDto(
+    val title: String,
+    val description: String,
+    val severity: String,
+)
+
+data class  CreateTodoRequest (
+    val title : String,
+    val description: String
+)
+
+data class TodoRequest(
+    val id: String,
+    val title: String,
+    val description: String,
+    val completed: Boolean
+)

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+
+option java_multiple_files = true;
+package com.debaterr.app.reabbitmq.demo;
+option java_package = "com.debaterr.app.reabbitmq.demo.proto";
+
+message Todo {
+  string id = 1;
+  string title = 2;
+  string description = 3;
+  bool completed = 4;
+}
+

@@ -1,5 +1,6 @@
 syntax = "proto3";
 import "user.proto";
+import "todo.proto";
 package com.debaterr.app.reabbitmq.demo;
 option java_package = "com.debaterr.app.reabbitmq.demo.proto";
 
@@ -9,5 +10,6 @@ message GenericEvent {
   oneof payload {
     Course course = 1;
     Student student = 2;
+    Todo todo = 3;
   };
 }

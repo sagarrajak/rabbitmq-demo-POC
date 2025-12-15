@@ -8,9 +8,14 @@ spring:
 
 
 rabbitmq:
+  mode: 'pubsub'
   queue:
     name: simplequeue
   exchange:
     name: simpleexchange
   routingkey:
     name: routingkey.application.name=reabbitmq.demo
+  fanoutexchange:
+    name: "pubsub.fanout"
+    queue1: "pubsub.queue1"
+    queue2: "pubsub.queue2"
